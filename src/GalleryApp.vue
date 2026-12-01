@@ -115,10 +115,10 @@ function showMorePhotos() {
       <span>新人新氣象，服務有力量</span>
     </footer>
 
-    <nav class="mobile-actions" aria-label="手機快速行動">
+    <nav class="mobile-actions mobile-actions-thanks" aria-label="手機快速行動">
       <a href="./#policies" data-track-event="policy_click" data-track-location="gallery_mobile_bar" data-track-id="overview">看政見</a>
       <a href="./#action" data-track-event="join_navigation" data-track-location="gallery_mobile_bar">加入我們</a>
-      <a href="https://donate.tpp.org.tw/support/MGHnhwbm" target="_blank" rel="noopener noreferrer" data-track-event="donate_click" data-track-location="gallery_mobile_bar">小額捐款</a>
+
     </nav>
   </div>
 </template>

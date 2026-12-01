@@ -100,7 +100,7 @@ onBeforeUnmount(() => {
       <nav id="about-navigation" class="main-nav" :class="{ 'is-open': menuOpen }" aria-label="主要選單">
         <a v-for="item in navItems" :key="item.href" :href="item.href" @click="closeMenu">{{ item.label }}</a>
         <a class="nav-action nav-join" href="#join" data-track-event="join_navigation" data-track-location="about_header" @click="closeMenu">加入我們</a>
-        <a class="nav-action nav-donate" href="https://donate.tpp.org.tw/support/MGHnhwbm" target="_blank" rel="noopener noreferrer" data-track-event="donate_click" data-track-location="about_header">小額捐款</a>
+
       </nav>
     </header>
 
@@ -201,10 +201,10 @@ onBeforeUnmount(() => {
     </main>
 
     <footer class="site-footer">
-      <div class="footer-main"><div class="footer-brand"><span class="brand-mark">吳</span><div><strong>吳亞倫・吳姐姐</strong><small>新人新氣象，服務有力量</small></div></div><div class="footer-contact"><a class="footer-contact-card" href="mailto:tppsanying@gmail.com" data-track-event="contact_click" data-track-location="about_footer"><span class="footer-contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7" /></svg></span><span class="footer-contact-copy"><small>聯絡團隊</small><strong>tppsanying@gmail.com</strong><span>寫信給我們</span></span></a><a class="footer-contact-card footer-location-card" href="https://maps.app.goo.gl/Yc6FjV2raULmgK2Q6" target="_blank" rel="noopener noreferrer" data-track-event="directions_click" data-track-location="about_footer"><span class="footer-contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z" /><circle cx="12" cy="9" r="2.4" /></svg></span><span class="footer-contact-copy"><small>競選服務處</small><strong>吳亞倫競選服務處</strong><span>開啟 Google 地圖</span></span></a></div></div>
+      <div class="footer-main"><div class="footer-brand"><span class="brand-mark">吳</span><div><strong>吳亞倫・吳姐姐</strong><small>新人新氣象，服務有力量</small></div></div><div class="footer-contact"><a class="footer-contact-card" href="mailto:tppsanying@gmail.com" data-track-event="contact_click" data-track-location="about_footer"><span class="footer-contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7" /></svg></span><span class="footer-contact-copy"><small>聯絡團隊</small><strong>tppsanying@gmail.com</strong><span>寫信給我們</span></span></a></div></div>
       <div class="footer-meta"><div class="footer-links"><a href="/">首頁</a><a href="gallery.html">照片牆</a><a href="https://www.facebook.com/profile.php?id=61584383458056" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.youtube.com/@wuyalun1209" target="_blank" rel="noopener noreferrer">YouTube</a></div><p>2026 吳亞倫／吳姐姐競選志工團隊</p></div>
     </footer>
 
-    <nav class="mobile-actions" aria-label="手機快速行動"><a href="/#policies">看政見</a><a href="#join">加入我們</a><a href="https://donate.tpp.org.tw/support/MGHnhwbm" target="_blank" rel="noopener noreferrer">小額捐款</a></nav>
+    <nav class="mobile-actions mobile-actions-thanks" aria-label="手機快速行動"><a href="/#policies">看政見</a><a href="#join">加入我們</a></nav>
   </div>
 </template>

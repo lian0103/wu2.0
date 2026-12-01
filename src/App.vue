@@ -510,7 +510,7 @@ function closeMenu() {
           <div class="action-copy" data-reveal>
             <p class="section-kicker light">JOIN THE MOVEMENT</p>
             <h2>一個人走得快，<br /><em>一群人走得更遠</em></h2>
-            <p>每一份支持，都是讓地方政治向前一步的力量。加入志工、分享理念，或用小額捐款一起完成這場清新的選舉。</p>
+            <p>每一份支持，都是讓地方政治向前一步的力量。加入志工、分享理念，一起關心地方、持續向前。</p>
             <div class="action-buttons">
               <a
                 class="button button-light"
@@ -523,16 +523,7 @@ function closeMenu() {
                 加入志工夥伴
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </a>
-              <a
-                class="button button-outline-light"
-                href="https://donate.tpp.org.tw/support/MGHnhwbm"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-track-event="donate_click"
-                data-track-location="action_section"
-              >
-                小額支持
-              </a>
+
             </div>
           </div>
           <div class="action-character" data-reveal>
@@ -562,23 +553,7 @@ function closeMenu() {
             </span>
           </a>
 
-          <a
-            class="footer-contact-card footer-location-card"
-            href="https://maps.app.goo.gl/Yc6FjV2raULmgK2Q6"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-track-event="directions_click"
-            data-track-location="footer"
-          >
-            <span class="footer-contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z" /><circle cx="12" cy="9" r="2.4" /></svg>
-            </span>
-            <span class="footer-contact-copy">
-              <small>競選服務處</small>
-              <strong>吳亞倫競選服務處</strong>
-              <span>開啟 Google 地圖</span>
-            </span>
-          </a>
+
         </div>
       </div>
 
