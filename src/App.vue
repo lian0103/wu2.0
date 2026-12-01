@@ -1,6 +1,5 @@
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
-import ElectionCountdown from './ElectionCountdown.vue'
 import portrait from './assets/人物_2.webp'
 import character from './assets/人物_1.webp'
 import gallerySource from './assets/gallery-source.jpg'
@@ -139,7 +138,6 @@ function closeMenu() {
 <template>
   <div class="site-shell">
     <a class="skip-link" href="#main">跳至主要內容</a>
-    <ElectionCountdown />
 
     <header class="site-header">
       <a href="#top" class="brand" aria-label="回到首頁" @click="closeMenu">
@@ -181,101 +179,22 @@ function closeMenu() {
     </header>
 
     <main id="main">
-      <section id="top" class="hero" aria-label="吳亞倫候選人介紹">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
-        <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
-
-        <div class="hero-content">
-          <div class="hero-copy">
-            <p class="hero-eyebrow hero-animate hero-delay-1">
-              <span class="pulse-dot"></span>
-              新北市議員參選人
-            </p>
-            <h1 class="hero-animate hero-delay-2">
-              <span class="name">吳亞倫</span>
-              <span class="nickname">吳姐姐</span>
-            </h1>
-            <div class="slogan hero-animate hero-delay-3">
-              <span>新人新氣象</span>
-              <strong>服務有力量<span class="slogan-mark">！</span></strong>
-            </div>
-            <p class="hero-lead hero-animate hero-delay-4">
-              從居住正義、育兒支持到安全交通，<br />
-              把市民每天遇到的問題，變成市政真正要解決的事。
-            </p>
-            <div class="hero-actions hero-animate hero-delay-5">
-              <a class="button button-primary" href="#policies" data-track-event="policy_click" data-track-location="hero" data-track-id="overview">
-                看五大政見
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M5 12h14M13 6l6 6-6 6" />
-                </svg>
-              </a>
-              <a class="button button-ghost" href="#action" data-track-event="join_navigation" data-track-location="hero">加入吳姐姐</a>
-            </div>
-            <div class="districts hero-animate hero-delay-6" aria-label="服務地區">
-              <span>土城</span><i></i><span>樹林</span><i></i><span>三峽</span><i></i><span>鶯歌</span>
-            </div>
+      <section id="top" class="thank-you" aria-labelledby="thank-you-title">
+        <div class="thank-you-wave" aria-hidden="true"></div>
+        <div class="thank-you-layout">
+          <div class="thank-you-copy">
+            <p class="thank-you-eyebrow">致每一位支持亞倫的你</p>
+            <h1 id="thank-you-title">感謝有你<br /><span>一路相挺</span></h1>
+            <p class="thank-you-message">謝謝每一份信任，謝謝每一次鼓勵。<br />這份溫暖，亞倫都放在心裡。</p>
+            <p class="thank-you-signature">吳亞倫 <span>敬上</span></p>
+            <a class="thank-you-link" href="https://www.facebook.com/share/p/1Gm7ua2CWW/" target="_blank" rel="noopener noreferrer" data-track-event="thank_you_click" data-track-location="hero" aria-label="感謝的話（Facebook，新分頁開啟）">感謝的話 <span aria-hidden="true">↗</span></a>
           </div>
-
-          <div class="hero-visual" aria-label="吳亞倫候選人形象照">
-            <div class="portrait-halo hero-animate hero-delay-2"></div>
-            <div class="portrait-word word-one" aria-hidden="true">NEW</div>
-            <div class="portrait-word word-two" aria-hidden="true">POWER</div>
-            <img class="hero-portrait hero-animate hero-delay-3" :src="portrait" alt="吳亞倫微笑形象照" />
-            <div class="candidate-badge hero-animate hero-delay-5">
-              <span>一步一腳印</span>
-              <strong>為地方認真</strong>
-            </div>
-            <div class="area-badge hero-animate hero-delay-6">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Z" />
-                <circle cx="12" cy="10" r="2" />
-              </svg>
-              <span>深耕<br /><strong>土樹三鶯</strong></span>
-            </div>
+          <div class="thank-you-visual">
+            <div class="thank-you-halo" aria-hidden="true"></div>
+            <img :src="portrait" alt="吳亞倫微笑向支持者致謝" width="1080" height="1080" fetchpriority="high" />
           </div>
         </div>
-
-        <div class="mobile-hero-content">
-          <p class="hero-eyebrow hero-animate hero-delay-1">
-            <span class="pulse-dot"></span>
-            新北市議員參選人
-          </p>
-          <h1 class="hero-animate hero-delay-2">
-            <span class="name">吳亞倫</span>
-            <span class="nickname">吳姐姐</span>
-          </h1>
-          <div class="slogan hero-animate hero-delay-3">
-            <span>新人新氣象</span>
-            <strong>服務有力量<span class="slogan-mark">！</span></strong>
-          </div>
-          <p class="mobile-hero-lead hero-animate hero-delay-4">
-            從居住正義、育兒支持到安全交通，把市民每天遇到的問題，變成市政真正要解決的事。
-          </p>
-          <div class="hero-actions hero-animate hero-delay-5">
-            <a class="button button-primary" href="#policies" data-track-event="policy_click" data-track-location="mobile_hero" data-track-id="overview">
-              看五大政見
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-            </a>
-            <a class="button button-ghost" href="#action" data-track-event="join_navigation" data-track-location="mobile_hero">加入吳姐姐</a>
-          </div>
-          <div class="mobile-hero-stage hero-animate hero-delay-5">
-            <div class="mobile-districts">
-              <span>服務選區</span>
-              <strong>土城・樹林<br />三峽・鶯歌</strong>
-            </div>
-            <div class="mobile-portrait-frame">
-              <div class="mobile-portrait-ring" aria-hidden="true"></div>
-              <img :src="portrait" alt="吳亞倫微笑形象照" />
-            </div>
-          </div>
-        </div>
-
-        <a class="scroll-cue" href="#policies" aria-label="向下瀏覽">
-          <span>SCROLL</span>
-          <i></i>
-        </a>
+        <div class="thank-you-footer"><span>土城・樹林・三峽・鶯歌</span><span>謝謝，一路有你。</span></div>
       </section>
 
       <section id="policies" class="section policies-section">

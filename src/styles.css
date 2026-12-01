@@ -3055,3 +3055,26 @@ svg {
     transform: none;
   }
 }
+
+/* Post-election thank-you hero. Keep copy live and the original portrait intact. */
+.thank-you { position: relative; isolation: isolate; overflow: hidden; padding: 110px clamp(24px, 5vw, 80px) 0; background: #faf8f2; }
+.thank-you-layout { position: relative; max-width: 1440px; min-height: min(750px, calc(100svh - 175px)); margin: 0 auto; display: grid; grid-template-columns: 1.04fr 1fr; align-items: center; }
+.thank-you-copy { position: relative; z-index: 2; padding: 42px 0 68px; }
+.thank-you-eyebrow { margin: 0 0 30px; padding-left: 18px; border-left: 4px solid #ffd85a; font-size: clamp(16px, 1.65vw, 24px); letter-spacing: .08em; }
+.thank-you h1 { margin: 0 0 36px; font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif; font-weight: 900; font-size: clamp(60px, 7.2vw, 108px); line-height: 1.24; letter-spacing: .025em; }
+.thank-you h1 span { position: relative; color: #139fa2; white-space: nowrap; }
+.thank-you h1 span::after { content: ""; position: absolute; bottom: -10px; left: 4%; width: 94%; height: 12px; border-top: 5px solid #ffd85a; border-radius: 50%; transform: rotate(-2deg); }
+.thank-you-message { margin: 0; font-size: clamp(16px, 1.65vw, 24px); line-height: 1.9; letter-spacing: .04em; }
+.thank-you-signature { margin: 24px 0 30px; font-family: "Kaiti TC", "Songti TC", serif; font-size: 32px; letter-spacing: .14em; }
+.thank-you-signature span { font-size: 18px; }
+.thank-you-link { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 58px; padding: 14px 42px; border-radius: 999px; background: #104b4e; color: white; font-size: 20px; font-weight: 700; transition: background .2s, transform .2s; }
+.thank-you-link:hover { background: #0b6669; transform: translateY(-2px); }
+.thank-you-link:focus-visible { outline: 3px solid #139fa2; outline-offset: 5px; }
+.thank-you-visual { align-self: stretch; position: relative; min-width: 0; }
+.thank-you-halo { position: absolute; width: 112%; aspect-ratio: 1; top: 6%; left: -4%; border-radius: 50%; background: #dfefea; z-index: -1; }
+.thank-you-visual img { position: absolute; height: 106%; width: auto; max-width: none; bottom: -44px; left: 50%; transform: translateX(-50%); object-fit: contain; }
+.thank-you-wave { position: absolute; z-index: -1; width: 80%; height: 240px; right: -20%; bottom: -80px; background: #70d1cc; border-radius: 50% 0 0 0; transform: rotate(-15deg); }
+.thank-you-footer { position: relative; z-index: 3; max-width: 1440px; margin: auto; border-top: 1px solid #9daead; min-height: 65px; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 16px; letter-spacing: .08em; }
+@media (min-width: 901px) and (max-height: 800px) { .thank-you-copy { padding-top: 15px; padding-bottom: 30px; } .thank-you h1 { font-size: clamp(60px, 6.4vw, 88px); margin-bottom: 26px; } .thank-you-eyebrow { margin-bottom: 20px; } .thank-you-signature { margin: 18px 0 22px; } }
+@media (max-width: 900px) { .thank-you { padding-top: 96px; } .thank-you-layout { grid-template-columns: 1fr; min-height: 0; } .thank-you-copy { padding: 20px 0 24px; } .thank-you h1 { font-size: clamp(54px, 11vw, 86px); } .thank-you-eyebrow { margin-bottom: 24px; } .thank-you-message { font-size: 17px; } .thank-you-signature { margin: 20px 0; } .thank-you-visual { height: 420px; width: min(100%, 520px); justify-self: center; } .thank-you-visual img { height: 112%; bottom: -25px; } .thank-you-halo { width: 100%; top: 5%; left: 0; } .thank-you-footer { font-size: 14px; } }
+@media (max-width: 480px) { .thank-you { padding-inline: 24px; } .thank-you h1 { font-size: clamp(49px, 12vw, 58px); } .thank-you-eyebrow { font-size: 16px; letter-spacing: .02em; } .thank-you-message { font-size: 16px; letter-spacing: 0; } .thank-you-visual { height: 340px; } .thank-you-footer { align-items: flex-start; flex-direction: column; justify-content: center; gap: 5px; padding: 12px 0; } }
