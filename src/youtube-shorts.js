@@ -1,4 +1,4 @@
-export const youtubeShortsUpdatedAt = '2026-12-03T09:07:00+08:00'
+export const youtubeShortsUpdatedAt = '2026-12-04T09:09:00+08:00'
 
 // 此清單取自 YouTube 頻道公開摘要。日後排程只需更新這個檔案。
 export const youtubeShorts = [
@@ -7,49 +7,49 @@ export const youtubeShorts = [
     category: '選戰行動',
     title: '守護阿北 11/28 出門投票 🍀✊ #吳亞倫吳姐姐 #新北市議員參選人 #台灣民眾黨',
     publishedAt: '2026-11-21T20:41:19-08:00',
-    views: 2809,
+    views: 2815,
   },
   {
     id: 'WfIWvbHf8RM',
     category: '夥伴應援',
     title: '都在歌聲裡了✨😊 里長連任、里長凍蒜🏅 #吳亞倫吳姐姐 #新北市議員參選人',
     publishedAt: '2026-11-16T03:27:20-08:00',
-    views: 2857,
+    views: 2858,
   },
   {
     id: '-8MNPtCTdAw',
     category: '選戰行動',
     title: '風雨無阻，堅定前行',
     publishedAt: '2026-11-14T05:02:12-08:00',
-    views: 1607,
+    views: 1611,
   },
   {
     id: '2-aSyG3OOSE',
     category: '夥伴應援',
     title: '祝福里長高票連任（特別版）',
     publishedAt: '2026-11-13T19:47:01-08:00',
-    views: 3025,
+    views: 3031,
   },
   {
     id: '60KbmgmfZP0',
     category: '選戰行動',
     title: '上午車掃結束，下午繼續嗡嗡嗡',
     publishedAt: '2026-11-12T21:03:48-08:00',
-    views: 4172,
+    views: 4180,
   },
   {
     id: 'GFs5qCNaND0',
     category: '選戰日常',
     title: '側拍紀錄｜選戰到了，北風北',
     publishedAt: '2026-11-11T14:58:40-08:00',
-    views: 2860,
+    views: 2861,
   },
   {
     id: 'kNHTLsPV4bA',
     category: '選戰日常',
     title: '07:30 上工，大家早安',
     publishedAt: '2026-11-09T15:56:30-08:00',
-    views: 5496,
+    views: 5497,
   },
   {
     id: 'bZOq-6RyGXo',
@@ -70,14 +70,14 @@ export const youtubeShorts = [
     category: '夥伴應援',
     title: 'TPP 團結向前，全台挺臣遠',
     publishedAt: '2026-11-08T04:11:43-08:00',
-    views: 4162,
+    views: 4175,
   },
   {
     id: '23Mty_4uZN4',
     category: '人物日常',
     title: '北大特區最常來吃的素食午餐',
     publishedAt: '2026-11-07T21:41:47-08:00',
-    views: 5495,
+    views: 5516,
   },
   {
     id: 'sZ01YAb_OdM',
@@ -175,7 +175,7 @@ export const youtubeShorts = [
     category: '地方行動',
     title: '樹林中華路與福順街路口，早安問候',
     publishedAt: '2026-10-19T17:50:20-07:00',
-    views: 3704,
+    views: 3706,
   },
   {
     id: 'LlemsjiaUUc',
@@ -231,7 +231,7 @@ export const youtubeShorts = [
     category: '選戰行動',
     title: '週末衝刺紀錄，亞倫到處嗡嗡嗡',
     publishedAt: '2026-09-13T15:10:37+00:00',
-    views: 2740,
+    views: 2742,
   },
   {
     id: 'YYpDfjiDGuM',
@@ -252,7 +252,7 @@ export const youtubeShorts = [
     category: '地方行動',
     title: '講到燒聲也要繼續！海山站街頭宣傳',
     publishedAt: '2026-09-08T14:43:06+00:00',
-    views: 3653,
+    views: 3670,
   },
   {
     id: 'tO9j9-dZ1XY',
@@ -315,6 +315,6 @@ export const youtubeShorts = [
     category: '夥伴應援',
     title: '跨區應援好鄰居，午後一起為理念努力',
     publishedAt: '2026-08-01T01:46:16+00:00',
-    views: 2048,
+    views: 2050,
   },
 ]
