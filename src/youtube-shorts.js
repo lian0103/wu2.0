@@ -1,4 +1,4 @@
-export const youtubeShortsUpdatedAt = '2026-12-05T09:01:00+08:00'
+export const youtubeShortsUpdatedAt = '2026-12-06T09:16:00+08:00'
 
 // 此清單取自 YouTube 頻道公開摘要。日後排程只需更新這個檔案。
 export const youtubeShorts = [
@@ -7,35 +7,35 @@ export const youtubeShorts = [
     category: '選戰行動',
     title: '守護阿北 11/28 出門投票 🍀✊ #吳亞倫吳姐姐 #新北市議員參選人 #台灣民眾黨',
     publishedAt: '2026-11-21T20:41:19-08:00',
-    views: 2819,
+    views: 2822,
   },
   {
     id: 'WfIWvbHf8RM',
     category: '夥伴應援',
     title: '都在歌聲裡了✨😊 里長連任、里長凍蒜🏅 #吳亞倫吳姐姐 #新北市議員參選人',
     publishedAt: '2026-11-16T03:27:20-08:00',
-    views: 2861,
+    views: 2863,
   },
   {
     id: '-8MNPtCTdAw',
     category: '選戰行動',
     title: '風雨無阻，堅定前行',
     publishedAt: '2026-11-14T05:02:12-08:00',
-    views: 1612,
+    views: 1613,
   },
   {
     id: '2-aSyG3OOSE',
     category: '夥伴應援',
     title: '祝福里長高票連任（特別版）',
     publishedAt: '2026-11-13T19:47:01-08:00',
-    views: 3045,
+    views: 3046,
   },
   {
     id: '60KbmgmfZP0',
     category: '選戰行動',
     title: '上午車掃結束，下午繼續嗡嗡嗡',
     publishedAt: '2026-11-12T21:03:48-08:00',
-    views: 4182,
+    views: 4193,
   },
   {
     id: 'GFs5qCNaND0',
@@ -70,14 +70,14 @@ export const youtubeShorts = [
     category: '夥伴應援',
     title: 'TPP 團結向前，全台挺臣遠',
     publishedAt: '2026-11-08T04:11:43-08:00',
-    views: 4201,
+    views: 4214,
   },
   {
     id: '23Mty_4uZN4',
     category: '人物日常',
     title: '北大特區最常來吃的素食午餐',
     publishedAt: '2026-11-07T21:41:47-08:00',
-    views: 5526,
+    views: 5550,
   },
   {
     id: 'sZ01YAb_OdM',
@@ -147,7 +147,7 @@ export const youtubeShorts = [
     category: '選戰心聲',
     title: '政治素人的參選理由，誠懇向市民朋友報告',
     publishedAt: '2026-10-27T06:34:58-07:00',
-    views: 3096,
+    views: 3097,
   },
   {
     id: 'hSNlyHzbnNQ',
@@ -161,7 +161,7 @@ export const youtubeShorts = [
     category: '人物日常',
     title: '真誠練唱，新北一起「川好勢」',
     publishedAt: '2026-10-23T02:54:17-07:00',
-    views: 2566,
+    views: 2567,
   },
   {
     id: 'CAEpr12HX58',
@@ -175,7 +175,7 @@ export const youtubeShorts = [
     category: '地方行動',
     title: '樹林中華路與福順街路口，早安問候',
     publishedAt: '2026-10-19T17:50:20-07:00',
-    views: 3707,
+    views: 3712,
   },
   {
     id: 'LlemsjiaUUc',
@@ -231,21 +231,21 @@ export const youtubeShorts = [
     category: '選戰行動',
     title: '週末衝刺紀錄，亞倫到處嗡嗡嗡',
     publishedAt: '2026-09-13T15:10:37+00:00',
-    views: 2743,
+    views: 2744,
   },
   {
     id: 'YYpDfjiDGuM',
     category: '最新動態',
     title: '官網上線，亞倫繼續努力✈️',
     publishedAt: '2026-09-11T13:07:09+00:00',
-    views: 1611,
+    views: 1616,
   },
   {
     id: '6lI9vh2jxo0',
     category: '人物日常',
     title: '國民體育日動起來！第一次打匹克球，球跑吳姐姐也跟著跑',
     publishedAt: '2026-09-09T08:09:28+00:00',
-    views: 1831,
+    views: 1832,
   },
   {
     id: 'JOGv0O3p2Ec',
@@ -259,7 +259,7 @@ export const youtubeShorts = [
     category: '地方行動',
     title: '夜騎隊熱血應援！樹林區的選擇，懇請支持吳亞倫',
     publishedAt: '2026-09-02T15:27:59+00:00',
-    views: 1802,
+    views: 1805,
   },
   {
     id: 'NHEXVTId584',
@@ -315,6 +315,6 @@ export const youtubeShorts = [
     category: '夥伴應援',
     title: '跨區應援好鄰居，午後一起為理念努力',
     publishedAt: '2026-08-01T01:46:16+00:00',
-    views: 2049,
+    views: 2051,
   },
 ]
