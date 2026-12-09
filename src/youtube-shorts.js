@@ -1,4 +1,4 @@
-export const youtubeShortsUpdatedAt = '2026-12-08T09:05:00+08:00'
+export const youtubeShortsUpdatedAt = '2026-12-09T09:11:00+08:00'
 
 // 此清單取自 YouTube 頻道公開摘要。日後排程只需更新這個檔案。
 export const youtubeShorts = [
@@ -7,7 +7,7 @@ export const youtubeShorts = [
     category: '選戰行動',
     title: '守護阿北 11/28 出門投票 🍀✊ #吳亞倫吳姐姐 #新北市議員參選人 #台灣民眾黨',
     publishedAt: '2026-11-21T20:41:19-08:00',
-    views: 2828,
+    views: 2834,
   },
   {
     id: 'WfIWvbHf8RM',
@@ -70,14 +70,14 @@ export const youtubeShorts = [
     category: '夥伴應援',
     title: 'TPP 團結向前，全台挺臣遠',
     publishedAt: '2026-11-08T04:11:43-08:00',
-    views: 4231,
+    views: 4234,
   },
   {
     id: '23Mty_4uZN4',
     category: '人物日常',
     title: '北大特區最常來吃的素食午餐',
     publishedAt: '2026-11-07T21:41:47-08:00',
-    views: 5588,
+    views: 5604,
   },
   {
     id: 'sZ01YAb_OdM',
@@ -112,7 +112,7 @@ export const youtubeShorts = [
     category: '人物日常',
     title: '大家早安，我是吳亞倫／吳姐姐',
     publishedAt: '2026-11-04T17:02:16-08:00',
-    views: 2193,
+    views: 2194,
   },
   {
     id: 'YSLMjoq-ka0',
@@ -147,7 +147,7 @@ export const youtubeShorts = [
     category: '選戰心聲',
     title: '政治素人的參選理由，誠懇向市民朋友報告',
     publishedAt: '2026-10-27T06:34:58-07:00',
-    views: 3097,
+    views: 3098,
   },
   {
     id: 'hSNlyHzbnNQ',
@@ -189,7 +189,7 @@ export const youtubeShorts = [
     category: '地方行動',
     title: '鶯歌二橋熱情揮手，用滿滿活力迎接美好的一天',
     publishedAt: '2026-10-14T17:21:08-07:00',
-    views: 3325,
+    views: 3326,
   },
   {
     id: 'jEVntAAge3o',
@@ -238,7 +238,7 @@ export const youtubeShorts = [
     category: '最新動態',
     title: '官網上線，亞倫繼續努力✈️',
     publishedAt: '2026-09-11T13:07:09+00:00',
-    views: 1622,
+    views: 1625,
   },
   {
     id: '6lI9vh2jxo0',
@@ -259,7 +259,7 @@ export const youtubeShorts = [
     category: '地方行動',
     title: '夜騎隊熱血應援！樹林區的選擇，懇請支持吳亞倫',
     publishedAt: '2026-09-02T15:27:59+00:00',
-    views: 1805,
+    views: 1807,
   },
   {
     id: 'NHEXVTId584',
@@ -280,7 +280,7 @@ export const youtubeShorts = [
     category: '地方議題',
     title: '北大特區要不要設吸菸室？吳姐姐聽你說',
     publishedAt: '2026-08-20T15:37:23+00:00',
-    views: 1802,
+    views: 1803,
   },
   {
     id: '-h4AXa8JZmU',
@@ -301,7 +301,7 @@ export const youtubeShorts = [
     category: '政策議題',
     title: '台灣要有鞭刑嗎？吳姐姐怎麼看？',
     publishedAt: '2026-08-10T22:48:18+00:00',
-    views: 2473,
+    views: 2475,
   },
   {
     id: 'isxcxiGRjVA',
@@ -315,6 +315,6 @@ export const youtubeShorts = [
     category: '夥伴應援',
     title: '跨區應援好鄰居，午後一起為理念努力',
     publishedAt: '2026-08-01T01:46:16+00:00',
-    views: 2053,
+    views: 2054,
   },
 ]
