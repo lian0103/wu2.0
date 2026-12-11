@@ -1,4 +1,4 @@
-export const youtubeShortsUpdatedAt = '2026-12-10T09:01:00+08:00'
+export const youtubeShortsUpdatedAt = '2026-12-11T09:09:00+08:00'
 
 // 此清單取自 YouTube 頻道公開摘要。日後排程只需更新這個檔案。
 export const youtubeShorts = [
@@ -7,7 +7,7 @@ export const youtubeShorts = [
     category: '選戰行動',
     title: '守護阿北 11/28 出門投票 🍀✊ #吳亞倫吳姐姐 #新北市議員參選人 #台灣民眾黨',
     publishedAt: '2026-11-21T20:41:19-08:00',
-    views: 2836,
+    views: 2837,
   },
   {
     id: 'WfIWvbHf8RM',
@@ -77,7 +77,7 @@ export const youtubeShorts = [
     category: '人物日常',
     title: '北大特區最常來吃的素食午餐',
     publishedAt: '2026-11-07T21:41:47-08:00',
-    views: 5612,
+    views: 5614,
   },
   {
     id: 'sZ01YAb_OdM',
@@ -140,7 +140,7 @@ export const youtubeShorts = [
     category: '夥伴應援',
     title: '感謝新莊陳世軒議員到三峽，為吳姐姐加油',
     publishedAt: '2026-10-29T08:09:42-07:00',
-    views: 3058,
+    views: 3059,
   },
   {
     id: 'WfZNI69kAu4',
@@ -168,7 +168,7 @@ export const youtubeShorts = [
     category: '最新動態',
     title: '吳姐姐忙防颱，10 月 25 日競總成立茶會見',
     publishedAt: '2026-10-22T06:47:15-07:00',
-    views: 4250,
+    views: 4252,
   },
   {
     id: 'wQLU0G9-orE',
@@ -224,21 +224,21 @@ export const youtubeShorts = [
     category: '地方行動',
     title: '行程精華｜55 秒看完 1 小時 43 分的直播',
     publishedAt: '2026-09-17T07:50:12-07:00',
-    views: 2372,
+    views: 2373,
   },
   {
     id: 'xA0DZkk_nzU',
     category: '選戰行動',
     title: '週末衝刺紀錄，亞倫到處嗡嗡嗡',
     publishedAt: '2026-09-13T15:10:37+00:00',
-    views: 2747,
+    views: 2748,
   },
   {
     id: 'YYpDfjiDGuM',
     category: '最新動態',
     title: '官網上線，亞倫繼續努力✈️',
     publishedAt: '2026-09-11T13:07:09+00:00',
-    views: 1629,
+    views: 1631,
   },
   {
     id: '6lI9vh2jxo0',
@@ -301,14 +301,14 @@ export const youtubeShorts = [
     category: '政策議題',
     title: '台灣要有鞭刑嗎？吳姐姐怎麼看？',
     publishedAt: '2026-08-10T22:48:18+00:00',
-    views: 2476,
+    views: 2477,
   },
   {
     id: 'isxcxiGRjVA',
     category: '地方行動',
     title: '把握每一次機會，亞倫衝衝衝！',
     publishedAt: '2026-08-01T12:25:10+00:00',
-    views: 2182,
+    views: 2183,
   },
   {
     id: 'd-NUNcOvfk4',
